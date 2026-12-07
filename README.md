@@ -58,4 +58,9 @@ The project examined:
 
 ## Project Outcome
 Developed an interactive Excel analytics solution combining data preparation, relational modelling, inventory calculations, supplier analysis, and dashboard reporting.
+
+
+
 <img width="710" height="712" alt="Supply_Chain_Dashboard" src="https://github.com/user-attachments/assets/8014e7d8-862a-461f-97e7-546a5ea7fec3" />
+
+<img width="1547" height="435" alt="Data_Quality_Summary" src="https://github.com/user-attachments/assets/878b4fd0-f4a1-4e39-9953-daacc7819632" />
